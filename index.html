@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aegis — Ad Blocker for Twitch</title>
-  <meta name="description" content="Block ads on live Twitch streams and replays, recover frozen video, and save clips with Aegis. A free Chrome extension with optional Pro tools.">
+  <meta name="description" content="Block ads on live Twitch streams and replays, recover frozen video, and save clips with Aegis. A free Firefox extension with optional Pro tools.">
   <meta name="theme-color" content="#090713">
   <meta property="og:title" content="Aegis — Ad Blocker for Twitch">
   <meta property="og:type" content="website">
-  <meta property="og:description" content="Watch Twitch. Skip the ads. A free Chrome extension for live streams and replays.">
+  <meta property="og:description" content="Watch Twitch. Skip the ads. A free Firefox extension for live streams and replays.">
   <meta property="og:image" content="https://scriptmaster101.github.io/assets/valley.webp">
   <link rel="icon" type="image/png" href="assets/aegis.png">
   <link rel="preload" href="assets/valley.webp" as="image">
@@ -23,13 +23,6 @@
     </symbol>
     <symbol id="arrow" viewBox="0 0 24 24">
       <path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-    </symbol>
-    <symbol id="chrome" viewBox="0 0 24 24">
-      <circle cx="12" cy="12" r="11.5" fill="white"/>
-      <path d="M2.06 6.2A11.5 11.5 0 0 1 22.4 7H12a5 5 0 0 0-4.33 7.5Z" fill="#ef4940"/>
-      <path d="M2.06 6.2 7.67 14.5A5 5 0 0 0 16.33 14.5L11.15 23.47A11.5 11.5 0 0 1 2.06 6.2Z" fill="#21ae68"/>
-      <path d="M22.4 7A11.5 11.5 0 0 1 11.15 23.47L16.33 14.5A5 5 0 0 0 12 7Z" fill="#ffcd41"/>
-      <circle cx="12" cy="12" r="4.65" stroke="white" stroke-width="1.55" fill="#2584f6"/>
     </symbol>
     <symbol id="tick" viewBox="0 0 24 24">
       <path d="m5 12 4 4 10-10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -66,8 +59,8 @@
         <h1 id="hero-title">Watch Twitch.<br><span>Skip the ads.</span></h1>
         <p>Aegis blocks ads on live streams and replays, fixes frozen playback, and lets you clip your favorite moments.</p>
         <div class="actions">
-          <a class="button primary" href="https://chromewebstore.google.com/detail/aegis-for-twitch/aghmfgncmpbgiajjgennegeclcmheijk" target="_blank" rel="noopener noreferrer">
-            <svg aria-hidden="true"><use href="#chrome"/></svg>Add to Chrome
+          <a class="button primary" href="https://addons.mozilla.org/en-US/firefox/addon/aegis-ad-blocker-for-twitch/" target="_blank" rel="noopener noreferrer">
+            <img class="browser" src="assets/firefox.png" width="23" height="23" alt="">Add to Firefox
           </a>
           <a class="button secondary" href="#demo" id="try">
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4.4a1.3 1.3 0 0 1 2-1.1l12 7.6a1.3 1.3 0 0 1 0 2.2L8 20.7a1.3 1.3 0 0 1-2-1.1z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/></svg>
@@ -147,7 +140,7 @@
               <li>Scroll to adjust volume</li>
               <li>15-second clips and full-resolution screenshots</li>
             </ul>
-            <a class="button primary" href="https://chromewebstore.google.com/detail/aegis-for-twitch/aghmfgncmpbgiajjgennegeclcmheijk" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#chrome"/></svg>Add to Chrome</a>
+            <a class="button primary" href="https://addons.mozilla.org/en-US/firefox/addon/aegis-ad-blocker-for-twitch/" target="_blank" rel="noopener noreferrer"><img class="browser" src="assets/firefox.png" width="23" height="23" alt="">Add to Firefox</a>
           </article>
           <article class="pro">
             <h3>Aegis Pro</h3>
@@ -168,12 +161,16 @@
       <div>
         <div class="kicker"><svg aria-hidden="true"><use href="#spark"/></svg>FAQ</div>
         <h2 id="faq-title">Questions?</h2>
-        <a class="textlink" href="mailto:clipfrenzyd@gmail.com?subject=Aegis%20for%20Twitch%20support">Contact the developer <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="textlink" href="mailto:falfaris994@gmail.com?subject=Aegis%20for%20Twitch%20support">Contact the developer <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <div class="answers">
         <details>
           <summary>How do I start using Aegis?</summary>
-          <p>Install Aegis from the <a href="https://chromewebstore.google.com/detail/aegis-for-twitch/aghmfgncmpbgiajjgennegeclcmheijk" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>, then reload any open Twitch tabs. Open Aegis from Chrome’s extensions menu to adjust your settings.</p>
+          <p>Install Aegis from <a href="https://addons.mozilla.org/en-US/firefox/addon/aegis-ad-blocker-for-twitch/" target="_blank" rel="noopener noreferrer">Firefox Add-ons</a>, then reload any open Twitch tabs. Open Aegis from Firefox’s extensions menu to adjust your settings.</p>
+        </details>
+        <details>
+          <summary>Is there a Chrome version?</summary>
+          <p>The Chrome Web Store listing is currently unavailable. You can install Aegis on desktop Firefox from <a href="https://addons.mozilla.org/en-US/firefox/addon/aegis-ad-blocker-for-twitch/" target="_blank" rel="noopener noreferrer">Mozilla’s official add-on page</a>.</p>
         </details>
         <details>
           <summary>Will it catch every ad?</summary>
@@ -181,15 +178,15 @@
         </details>
         <details>
           <summary>How do I save a clip or screenshot?</summary>
-          <p>Enable replay recording in the Clips tab and let it build a buffer. Press <kbd>Shift</kbd> + <kbd>C</kbd> to save a clip or <kbd>Shift</kbd> + <kbd>S</kbd> for a screenshot. If prompted, allow downloads to save the file.</p>
+          <p>Turn on <strong>Instant Replay Clips</strong> in the Clips tab and let it build a buffer. Press <kbd>Shift</kbd> + <kbd>C</kbd> to save a clip or <kbd>Shift</kbd> + <kbd>S</kbd> for a screenshot. If prompted, allow downloads to save the file.</p>
         </details>
         <details>
           <summary>What does Aegis store?</summary>
-          <p>Aegis saves preferences, playback positions and Pro license information in your browser. Some features use external services for playback, replay searches and license checks. Read the <a href="https://vod-finder.falfaris994.workers.dev/privacy" target="_blank" rel="noopener noreferrer">extension privacy policy</a> for details.</p>
+          <p>Aegis saves preferences, playback positions and Pro license information in your browser. Some features use external services for playback, replay searches and license checks. Read the <a href="https://addons.mozilla.org/en-US/firefox/addon/aegis-ad-blocker-for-twitch/privacy/" target="_blank" rel="noopener noreferrer">extension privacy policy</a> for details.</p>
         </details>
         <details>
           <summary>Who makes Aegis?</summary>
-          <p>I’m <a href="https://github.com/ScriptMaster101" target="_blank" rel="noopener noreferrer">ScriptMaster101</a>, the independent developer behind Aegis. I built it to make watching streams, saving clips and finding replays easier. If you run into a problem, email me with your browser version and what you were watching.</p>
+          <p>I’m <a href="https://addons.mozilla.org/en-US/firefox/user/20394445/" target="_blank" rel="noopener noreferrer">Rokan</a> (<a href="https://github.com/ScriptMaster101" target="_blank" rel="noopener noreferrer">ScriptMaster101 on GitHub</a>), the independent developer behind Aegis. I built it to make watching streams, saving clips and finding replays easier. If you run into a problem, email me with your browser version and what you were watching.</p>
         </details>
       </div>
     </section>
@@ -199,8 +196,8 @@
       <div class="footlinks">
         <a class="brand" href="#top" aria-label="Back to top"><img src="assets/aegis.png" width="34" height="34" alt="">Aegis</a>
         <a href="https://github.com/ScriptMaster101" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://vod-finder.falfaris994.workers.dev/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a>
-        <a href="mailto:clipfrenzyd@gmail.com?subject=Aegis%20for%20Twitch%20support">Support</a>
+        <a href="https://addons.mozilla.org/en-US/firefox/addon/aegis-ad-blocker-for-twitch/privacy/" target="_blank" rel="noopener noreferrer">Privacy policy</a>
+        <a href="mailto:falfaris994@gmail.com?subject=Aegis%20for%20Twitch%20support">Support</a>
       </div>
       <p>Aegis is an independent project by <a href="https://github.com/ScriptMaster101" target="_blank" rel="noopener noreferrer">ScriptMaster101</a>. Twitch Interactive, Inc. has no affiliation with Aegis and does not sponsor or endorse it.</p>
     </div>
@@ -209,8 +206,8 @@
     <form method="dialog"><button aria-label="Close" class="close">×</button></form>
     <div class="kicker"><svg aria-hidden="true"><use href="#spark"/></svg>Aegis Pro</div>
     <h2 id="pro-title">Upgrade in the extension</h2>
-    <ol><li>Install Aegis and open a Twitch stream in Chrome.</li><li>Click the Aegis shield in your extensions menu and select <strong>Upgrade</strong>.</li><li>Review the price and terms in the extension, then choose a plan. Use your Polar license key to activate Pro.</li></ol>
-    <a class="button primary" href="https://chromewebstore.google.com/detail/aegis-for-twitch/aghmfgncmpbgiajjgennegeclcmheijk" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#chrome"/></svg>Open Chrome Web Store</a>
+    <ol><li>Install Aegis and open a Twitch stream in Firefox.</li><li>Click the Aegis shield in your extensions menu and select <strong>Upgrade</strong>.</li><li>Review the price and terms in the extension, then choose a plan. Use your Polar license key to activate Pro.</li></ol>
+    <a class="button primary" href="https://addons.mozilla.org/en-US/firefox/addon/aegis-ad-blocker-for-twitch/" target="_blank" rel="noopener noreferrer"><img class="browser" src="assets/firefox.png" width="23" height="23" alt="">Open Firefox Add-ons</a>
   </dialog>
 </body>
 </html>

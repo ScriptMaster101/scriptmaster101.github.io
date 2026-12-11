@@ -56,7 +56,7 @@ h1 span{color:#b27bff;background:linear-gradient(100deg,#a779ff 10%,#ce95ff 93%)
 .actions{margin-top:31px;gap:14px}
 .button{border-radius:11px;justify-content:center;gap:10px;min-height:54px;padding:0 24px;font-weight:650;font-size:.97rem;letter-spacing:-.02em;transition:transform .18s,background .18s,box-shadow .18s,border-color .18s}
 .primary{background:linear-gradient(110deg,#8742ff,#7733ef);box-shadow:inset 0 1px 0 #ffffff3d,0 6px 28px #7b2df239;border:1px solid #ac77ff72}
-.primary svg{width:23px;height:23px}
+.primary .browser{width:23px;height:23px}
 .secondary{color:#fcfaff;border:1px solid #ffffff3b;background:#181424a8}
 .secondary svg{width:18px;height:18px}
 .primary:hover{box-shadow:inset 0 1px 0 #ffffff38,0 9px 33px #8b4dfa61;background:linear-gradient(110deg,#914eff,#813bff)}
@@ -223,7 +223,7 @@ dialog strong{color:white}
   .footlinks .brand{width:100%}
   .playback{gap:6px}
   .player{border-radius:12px}
-  .primary svg{width:20px;height:20px}
+  .primary .browser{width:20px;height:20px}
   .button{gap:8px;padding-inline:16px}
   dialog{padding:32px 23px 23px}
 }
@@ -235,7 +235,7 @@ dialog strong{color:white}
 @media(max-width:390px){
   .button{font-size:.8rem}
   .actions .button{font-size:.81rem;gap:6px;padding-inline:9px}
-  .primary svg,.secondary svg{width:17px;height:17px}
+  .primary .browser,.secondary svg{width:17px;height:17px}
   .trio article{gap:15px}
   .intro p{font-size:.92rem}
   .ad{padding-bottom:17%}
