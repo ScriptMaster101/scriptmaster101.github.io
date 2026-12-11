@@ -1,6 +1,8 @@
 # Aegis for Twitch
 
-The independent project site for [Aegis — Ad Blocker for Twitch](https://addons.mozilla.org/en-US/firefox/addon/aegis-ad-blocker-for-twitch/).
+[Visit the Aegis website](https://scriptmaster101.github.io/) · [Try the interactive demo](https://scriptmaster101.github.io/#demo) · [Add to Firefox](https://addons.mozilla.org/en-US/firefox/addon/aegis-ad-blocker-for-twitch/)
+
+Aegis is an independent Twitch ad blocker with freeze recovery, instant clips and replay tools. The Firefox edition is available now. The Chrome Web Store listing is currently unavailable.
 
 The Firefox add-on is published by [Rokan](https://addons.mozilla.org/en-US/firefox/user/20394445/). The page includes a five-second simulated ad break. The demo runs in the browser and does not read or change any extension settings.
 
