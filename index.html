@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aegis — Ad Blocker for Twitch</title>
+  <meta name="description" content="Block ads on live Twitch streams and replays, recover frozen video, and save clips with Aegis. A free Chrome extension with optional Pro tools.">
+  <meta name="theme-color" content="#090713">
+  <meta property="og:title" content="Aegis — Ad Blocker for Twitch">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Watch Twitch. Skip the ads. A free Chrome extension for live streams and replays.">
+  <meta property="og:image" content="https://scriptmaster101.github.io/assets/valley.webp">
+  <link rel="icon" type="image/png" href="assets/aegis.png">
+  <link rel="preload" href="assets/valley.webp" as="image">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.79-.24.79-.55v-2.14c-3.21.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.25.45-2.29 1.2-3.1-.12-.29-.52-1.47.11-3.06 0 0 .98-.3 3.17 1.19a10.98 10.98 0 0 1 5.78 0c2.2-1.49 3.16-1.2 3.16-1.2.64 1.6.24 2.78.12 3.07.75.81 1.2 1.85 1.2 3.1 0 4.43-2.7 5.4-5.27 5.7.41.37.78 1.08.78 2.17v3.11c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .8Z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </symbol>
+    <symbol id="chrome" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="11.5" fill="white"/>
+      <path d="M2.06 6.2A11.5 11.5 0 0 1 22.4 7H12a5 5 0 0 0-4.33 7.5Z" fill="#ef4940"/>
+      <path d="M2.06 6.2 7.67 14.5A5 5 0 0 0 16.33 14.5L11.15 23.47A11.5 11.5 0 0 1 2.06 6.2Z" fill="#21ae68"/>
+      <path d="M22.4 7A11.5 11.5 0 0 1 11.15 23.47L16.33 14.5A5 5 0 0 0 12 7Z" fill="#ffcd41"/>
+      <circle cx="12" cy="12" r="4.65" stroke="white" stroke-width="1.55" fill="#2584f6"/>
+    </symbol>
+    <symbol id="tick" viewBox="0 0 24 24">
+      <path d="m5 12 4 4 10-10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 13 13">
+      <path fill="currentColor" d="M6 0h1v3h1v2h2v1h3v1h-3v1H8v2H7v3H6v-3H5V8H3V7H0V6h3V5h2V3h1z"/>
+    </symbol>
+  </svg>
+  <header id="top">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Aegis home"><img src="assets/aegis.png" width="40" height="40" alt="">Aegis</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+      </nav>
+      <a class="github" href="https://github.com/ScriptMaster101" aria-label="Developer on GitHub" target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg class="external" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+      <button id="menu" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false" hidden><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="sky" aria-hidden="true">
+        <img src="assets/valley.webp" alt="" width="1942" height="809" fetchpriority="high">
+        <svg><use href="#spark"/></svg><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg>
+      </div>
+      <div class="wrap intro">
+        <div class="kicker">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" fill-rule="evenodd" d="M5 1h18v13l-5 5h-4l-4 4H7v-4H1V6zm2 2v12h4v4l4-4h3l3-3V3zm5 3h2v5h-2zm5 0h2v5h-2z"/>
+          </svg>
+          Twitch ad blocker
+        </div>
+        <h1 id="hero-title">Watch Twitch.<br><span>Skip the ads.</span></h1>
+        <p>Aegis blocks ads on live streams and replays, fixes frozen playback, and lets you clip your favorite moments.</p>
+        <div class="actions">
+          <a class="button primary" href="https://chromewebstore.google.com/detail/aegis-for-twitch/aghmfgncmpbgiajjgennegeclcmheijk" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true"><use href="#chrome"/></svg>Add to Chrome
+          </a>
+          <a class="button secondary" href="#demo" id="try">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4.4a1.3 1.3 0 0 1 2-1.1l12 7.6a1.3 1.3 0 0 1 0 2.2L8 20.7a1.3 1.3 0 0 1-2-1.1z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/></svg>
+            Try the demo
+          </a>
+        </div>
+        <div class="meta"><svg aria-hidden="true"><use href="#tick"/></svg> Free to install <i></i> No sign-up required</div>
+      </div>
+    </section>
+    <section id="features" class="strip" aria-label="Free features">
+      <div class="wrap trio">
+        <article>
+          <svg class="pixel-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#cfa9ff" d="M10 1h4v1h3v1h3v1h2v9h-1v3h-2v3h-2v1h-2v2h-2v1h-2v-1H9v-2H7v-1H5v-3H3v-3H2V4h2V3h3V2h3z"/>
+            <path fill="#8041ef" d="M4 6h3V5h3V4h4v1h3v1h3v7h-1v2h-2v3h-2v1h-2v2h-2v-2H9v-1H7v-3H5v-2H4z"/>
+            <path fill="#5326a2" d="M12 4h2v1h3v1h3v7h-1v2h-2v3h-2v1h-2v2h-1z"/>
+            <path fill="#f3eeff" d="M6 11h2v1h1v1h2v-2h2V9h2V7h2v3h-2v2h-2v2h-2v2H9v-1H8v-1H6z"/>
+          </svg>
+          <div><h2>Live &amp; VOD blocking</h2><p>Skip ad breaks on live channels and past broadcasts.</p></div>
+        </article>
+        <article>
+          <svg class="pixel-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#7440e6" d="M12 1h7v3h-2v3h-2v2h6v3h-2v2h-2v2h-2v2h-2v2h-2v2H9v2H5v-4h2v-4h1v-2H3v-3h2V9h2V7h2V5h2V3h1z"/>
+            <path fill="#bc89ff" d="M11 1h7v2h-2v3h-2v3h6v2h-2v2h-2v2h-2v2h-2v2h-2v2H8v2H5v-3h1v-3h1v-4H3v-2h2V9h2V7h1V5h2V3h1z"/>
+            <path fill="#f2deff" d="M11 1h7v1h-6v2h-1v2h-1v2H8v2H6v2H3v-1h2V9h2V7h1V5h2V3h1zM13 9h7v1h-7z"/>
+          </svg>
+          <div><h2>Freeze recovery</h2><p>Restart stalled playback without refreshing the whole page.</p></div>
+        </article>
+        <article>
+          <svg class="pixel-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#8446f1" d="M2 5h3V4h4V3h5V2h5V1h2v3h1v3h-4v1h-5v1h-1v1h10v11h-1v1H3v-1H2V10H1V5z"/>
+            <path fill="#c899ff" d="M2 5h3V4h4V3h5V2h5V1h2v3h1v2h-4v1h-5v1H8v1H3v1h19v11h-2v-9H4v9H2V10H1V5z"/>
+            <path fill="#5420a8" d="M5 5h3v2h1v1H6V7H5zm6-1h3v1h1v2h-3V6h-1zm6-2h2v1h1v2h-2V4h-1zM4 12h16v8H4z"/>
+            <path fill="#fff" d="M10 13h2v1h2v1h2v2h-2v1h-2v1h-2z"/>
+          </svg>
+          <div><h2>Instant replay</h2><p>Press <kbd>Shift</kbd> + <kbd>C</kbd> to save the last 15 seconds as a clip.</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section demo" id="demo" aria-labelledby="demo-title">
+      <div class="demo-info">
+        <div class="kicker"><svg aria-hidden="true"><use href="#spark"/></svg>Interactive demo</div>
+        <h2 id="demo-title">Stay in the stream.</h2>
+        <p>Try a simulated ad break. Switch Aegis on and off to see what happens to the player.</p>
+        <button class="toggle" type="button" role="switch" aria-label="Aegis in demo" aria-checked="true" id="switch">
+          <img src="assets/aegis.png" width="28" height="28" alt="">
+          <span>Aegis <b id="toggle-label">on</b></span><i></i>
+        </button>
+        <small>This switch only affects the demo.</small>
+      </div>
+      <div class="player" id="player">
+        <img class="fox" src="assets/forest.webp" loading="lazy" width="1280" height="720" alt="Pixel art of a small fox on a forest platform at sunset">
+        <div class="live"><i></i> Live</div>
+        <div class="ad" hidden>
+          <span class="soda" aria-hidden="true">✦</span>
+          <strong>Pixel Pop</strong><span>Simulated ad</span>
+        </div>
+        <div class="playback">
+          <div role="status" aria-live="polite"><span id="notice">Ad break skipped</span></div>
+          <div class="track"><div></div></div>
+          <div class="bottom"><span>Fox Run <i>/</i> Demo</span><button id="replay" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 2.4 7.2M3 4v7h7"/></svg>Replay break</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="pricing section" id="pricing" aria-labelledby="plans">
+      <div class="wrap">
+        <div class="kicker"><svg aria-hidden="true"><use href="#spark"/></svg>Pricing</div>
+        <h2 id="plans">Ad blocking stays free.</h2>
+        <div class="plans">
+          <article>
+            <h3>Aegis Free</h3>
+            <div class="cost">$0 <span>forever</span></div>
+            <p>Everything you need to watch and clip.</p>
+            <ul>
+              <li>Ad blocking for live streams and replays</li>
+              <li>Freeze recovery and background quality protection</li>
+              <li>Scroll to adjust volume</li>
+              <li>15-second clips and full-resolution screenshots</li>
+            </ul>
+            <a class="button primary" href="https://chromewebstore.google.com/detail/aegis-for-twitch/aghmfgncmpbgiajjgennegeclcmheijk" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#chrome"/></svg>Add to Chrome</a>
+          </article>
+          <article class="pro">
+            <h3>Aegis Pro</h3>
+            <div class="cost">$2.99 <span>/ month</span></div>
+            <p>Start with a 3-day trial on the monthly plan or pay $12.99 once for lifetime access.</p>
+            <ul>
+              <li>Everything in Free, plus clips up to 2 minutes</li>
+              <li>VOD Finder and saved playback positions</li>
+              <li>Audio boost and volume leveling</li>
+              <li>Automatic point claims and fewer pop-ups</li>
+            </ul>
+            <button class="button secondary" id="upgrade" type="button" aria-haspopup="dialog">How to get Pro <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section faq" id="faq" aria-labelledby="faq-title">
+      <div>
+        <div class="kicker"><svg aria-hidden="true"><use href="#spark"/></svg>FAQ</div>
+        <h2 id="faq-title">Questions?</h2>
+        <a class="textlink" href="mailto:clipfrenzyd@gmail.com?subject=Aegis%20for%20Twitch%20support">Contact the developer <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="answers">
+        <details>
+          <summary>How do I start using Aegis?</summary>
+          <p>Install Aegis from the <a href="https://chromewebstore.google.com/detail/aegis-for-twitch/aghmfgncmpbgiajjgennegeclcmheijk" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>, then reload any open Twitch tabs. Open Aegis from Chrome’s extensions menu to adjust your settings.</p>
+        </details>
+        <details>
+          <summary>Will it catch every ad?</summary>
+          <p>Twitch changes how it delivers ads, so some breaks can still get through. Check that Aegis is up to date and that blocking is on for the type of video you’re watching. If playback stalls, open Aegis and select <strong>Fix Freeze</strong>.</p>
+        </details>
+        <details>
+          <summary>How do I save a clip or screenshot?</summary>
+          <p>Enable replay recording in the Clips tab and let it build a buffer. Press <kbd>Shift</kbd> + <kbd>C</kbd> to save a clip or <kbd>Shift</kbd> + <kbd>S</kbd> for a screenshot. If prompted, allow downloads to save the file.</p>
+        </details>
+        <details>
+          <summary>What does Aegis store?</summary>
+          <p>Aegis saves preferences, playback positions and Pro license information in your browser. Some features use external services for playback, replay searches and license checks. Read the <a href="https://vod-finder.falfaris994.workers.dev/privacy" target="_blank" rel="noopener noreferrer">extension privacy policy</a> for details.</p>
+        </details>
+        <details>
+          <summary>Who makes Aegis?</summary>
+          <p>I’m <a href="https://github.com/ScriptMaster101" target="_blank" rel="noopener noreferrer">ScriptMaster101</a>, the independent developer behind Aegis. I built it to make watching streams, saving clips and finding replays easier. If you run into a problem, email me with your browser version and what you were watching.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footlinks">
+        <a class="brand" href="#top" aria-label="Back to top"><img src="assets/aegis.png" width="34" height="34" alt="">Aegis</a>
+        <a href="https://github.com/ScriptMaster101" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://vod-finder.falfaris994.workers.dev/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a>
+        <a href="mailto:clipfrenzyd@gmail.com?subject=Aegis%20for%20Twitch%20support">Support</a>
+      </div>
+      <p>Aegis is an independent project by <a href="https://github.com/ScriptMaster101" target="_blank" rel="noopener noreferrer">ScriptMaster101</a>. Twitch Interactive, Inc. has no affiliation with Aegis and does not sponsor or endorse it.</p>
+    </div>
+  </footer>
+  <dialog id="pro-info" aria-labelledby="pro-title">
+    <form method="dialog"><button aria-label="Close" class="close">×</button></form>
+    <div class="kicker"><svg aria-hidden="true"><use href="#spark"/></svg>Aegis Pro</div>
+    <h2 id="pro-title">Upgrade in the extension</h2>
+    <ol><li>Install Aegis and open a Twitch stream in Chrome.</li><li>Click the Aegis shield in your extensions menu and select <strong>Upgrade</strong>.</li><li>Review the price and terms in the extension, then choose a plan. Use your Polar license key to activate Pro.</li></ol>
+    <a class="button primary" href="https://chromewebstore.google.com/detail/aegis-for-twitch/aghmfgncmpbgiajjgennegeclcmheijk" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#chrome"/></svg>Open Chrome Web Store</a>
+  </dialog>
+</body>
+</html>
